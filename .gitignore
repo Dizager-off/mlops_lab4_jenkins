@@ -1,0 +1,9 @@
+my_env/
+data/
+models/
+mlruns/
+best_model_mlflow/
+__pycache__/
+*.pyc
+*.pkl
+best_model.txt
